@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+plotly
+python-dateutil
+Pillow
+openpyxl
+xlsxwriter
+# Optional (enable more features):
+openai
+reportlab
+python-docx
+statsmodels
+prophet
